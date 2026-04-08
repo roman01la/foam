@@ -1,4 +1,4 @@
-import { CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 import { useStore } from '../../store/useStore';
 import type { SolverState } from '../../store/types';
 

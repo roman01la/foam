@@ -1,4 +1,4 @@
-import { CSSProperties, useEffect, useRef, useState, useMemo } from 'react';
+import { useEffect, useRef, useState, useMemo, type CSSProperties } from 'react';
 import {
   LineChart,
   Line,
@@ -188,7 +188,7 @@ function ResidualsTab() {
                 fontFamily: 'inherit',
               }}
               labelStyle={{ color: colors.textMuted }}
-              formatter={(value: number) => value.toExponential(3)}
+              formatter={(value) => typeof value === 'number' ? value.toExponential(3) : String(value)}
             />
             <Legend
               wrapperStyle={{ fontSize: 10, paddingTop: 0 }}

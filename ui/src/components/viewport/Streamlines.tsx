@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import * as THREE from 'three';
 import { useStore } from '../../store/useStore';
 import { getColorMapColors } from './colorMaps';
 import type { MeshData, VectorFieldData, StreamlineConfig, ColorMap } from '../../store/types';
@@ -357,15 +356,11 @@ export function Streamlines() {
           <bufferGeometry>
             <bufferAttribute
               attach="attributes-position"
-              array={line.positions}
-              count={line.count}
-              itemSize={3}
+              args={[line.positions, 3]}
             />
             <bufferAttribute
               attach="attributes-color"
-              array={line.colors}
-              count={line.count}
-              itemSize={3}
+              args={[line.colors, 3]}
             />
           </bufferGeometry>
           <lineBasicMaterial vertexColors linewidth={2} depthTest />

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "foam",
+  "account_id": "b49f562ad79d2cfcb9148a2427ee2454",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "./ui/dist",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -130,7 +130,6 @@ export function loadMesh(files: CaseFiles): {
   const points = parsePoints(files.points);
   const faces = parseFaces(files.faces);
   const owner = parseNumberList(files.owner);
-  const neighbour = parseNumberList(files.neighbour);
   const patches = parseBoundary(files.boundary);
 
   let nCells = 0;
@@ -263,10 +262,8 @@ export function parseBoundaryConditions(content: string, patchNames: string[]): 
     if (content[i] === '{') depth++;
     else if (content[i] === '}') { depth--; if (depth === 0) { braceEnd = i; break; } }
   }
-  const bfMatch = braceEnd > 0 ? [null, content.substring(braceStart + 1, braceEnd)] : null;
-  if (!bfMatch) return bcs;
-
-  const body = bfMatch[1];
+  if (braceEnd <= 0) return bcs;
+  const body = content.substring(braceStart + 1, braceEnd);
   for (const name of patchNames) {
     const patchRe = new RegExp(`${name}\\s*\\{([^}]+)\\}`);
     const m = body.match(patchRe);

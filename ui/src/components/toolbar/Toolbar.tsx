@@ -1,4 +1,4 @@
-import { CSSProperties, useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef, useCallback, type CSSProperties } from 'react';
 import { Play, Square, Maximize, Camera, FolderOpen, Download, Wand2, Box, Columns } from 'lucide-react';
 import { useStore } from '../../store/useStore';
 import { openFilePicker, openSTLPicker } from '../FileImport';

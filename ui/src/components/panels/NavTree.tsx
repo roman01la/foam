@@ -1,4 +1,4 @@
-import { CSSProperties, ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Box, Layers, Frame, Play, BarChart3, ChevronRight, ChevronDown } from 'lucide-react';
 import { useStore } from '../../store/useStore';
 import type { NavSection } from '../../store/types';

@@ -309,9 +309,7 @@ export function IsoSurface() {
       <bufferGeometry>
         <bufferAttribute
           attach="attributes-position"
-          array={linePositions}
-          count={linePositions.length / 3}
-          itemSize={3}
+          args={[linePositions, 3]}
         />
       </bufferGeometry>
       <lineBasicMaterial color="#ffffff" linewidth={2} depthTest />

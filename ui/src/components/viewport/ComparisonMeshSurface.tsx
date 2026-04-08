@@ -121,15 +121,11 @@ export function ComparisonMeshSurface({ side }: { side: 'left' | 'right' }) {
           <bufferGeometry>
             <bufferAttribute
               attach="attributes-position"
-              array={mesh.positions}
-              count={mesh.positions.length / 3}
-              itemSize={3}
+              args={[mesh.positions, 3]}
             />
             <bufferAttribute
               attach="attributes-normal"
-              array={mesh.normals}
-              count={mesh.normals.length / 3}
-              itemSize={3}
+              args={[mesh.normals, 3]}
             />
           </bufferGeometry>
           <meshBasicMaterial

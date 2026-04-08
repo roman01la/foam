@@ -15,7 +15,6 @@ import type {
   CutPlaneConfig,
   ProbeData,
   Toast,
-  IsoSurfaceConfig,
   StreamlineConfig,
   ComparisonState,
   ViewportConfig,

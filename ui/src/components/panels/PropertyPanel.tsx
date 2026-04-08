@@ -1,4 +1,4 @@
-import { CSSProperties, useState } from 'react';
+import { useState, type CSSProperties, type ReactElement } from 'react';
 import { useStore } from '../../store/useStore';
 import type { RenderMode, ColorMap, BoundaryCondition, ViewportConfig } from '../../store/types';
 
@@ -851,7 +851,7 @@ function ResultsPanel() {
   );
 }
 
-const panelMap: Record<string, () => JSX.Element> = {
+const panelMap: Record<string, () => ReactElement> = {
   mesh: MeshPanel,
   fields: FieldsPanel,
   boundaryConditions: BoundaryConditionsPanel,
