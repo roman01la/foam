@@ -1,0 +1,3 @@
+[submodule "OpenFOAM-10"]
+	path = OpenFOAM-10
+	url = https://github.com/OpenFOAM/OpenFOAM-10.git

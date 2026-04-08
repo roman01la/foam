@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 13px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #16213e;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a4a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a6a;
+}
+
+/* Allotment sash styling */
+.sash-container .sash {
+  background: #2a2a4a !important;
+}
+
+input, select, button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+input[type="number"], input[type="text"], select {
+  background: #0f0f23;
+  border: 1px solid #2a2a4a;
+  color: #e0e0e0;
+  padding: 4px 8px;
+  border-radius: 3px;
+  outline: none;
+}
+input[type="number"]:focus, input[type="text"]:focus, select:focus {
+  border-color: #00d4ff;
+}
